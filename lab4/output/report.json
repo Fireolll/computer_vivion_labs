@@ -1,0 +1,56 @@
+{
+  "config": {
+    "landsat_path": "data/landsat.png",
+    "bing_path": "data/bing.png",
+    "roi_path": "data/roi.json",
+    "control_points_path": "data/control_points.json",
+    "output_dir": "output",
+    "max_width": 1600,
+    "detector": "SIFT",
+    "nfeatures": 6000,
+    "ratio": 0.8,
+    "ransac_thr": 10.0,
+    "mutual_check": true,
+    "min_match_dist_px": 3.0,
+    "use_white_balance": true,
+    "use_clahe": true,
+    "clahe_clip_limit": 2.0,
+    "clahe_tile_grid": [
+      8,
+      8
+    ],
+    "use_bing_blur": true,
+    "bing_blur_kernel": [
+      5,
+      5
+    ],
+    "bing_blur_sigma": 1.5,
+    "use_median": false
+  },
+  "n_kp_landsat": 2663,
+  "n_kp_bing": 6000,
+  "n_good": 22,
+  "n_inliers": 12,
+  "n_good_roi": 11,
+  "n_inliers_roi": 9,
+  "p_id": 0.8182,
+  "mean_reproj_px": 1.271,
+  "control_reproj_px": 2.05,
+  "homography": [
+    [
+      1.5328210683384704,
+      -0.07892384359105362,
+      252.88851488482308
+    ],
+    [
+      -0.001493397463542555,
+      1.5100323166876837,
+      134.32463704902366
+    ],
+    [
+      -2.2084433309108215e-06,
+      -0.0001043460103925384,
+      1.0
+    ]
+  ]
+}

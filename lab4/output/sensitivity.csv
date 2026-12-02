@@ -1,0 +1,11 @@
+experiment,detector,n_good,n_inliers,n_good_roi,n_inliers_roi,p_id,mean_reproj_px,control_reproj_px
+"SIFT | Базовий (ratio=0.80, WB+CLAHE+Blur)",SIFT,22,12,11,9,0.8182,1.271,2.05
+SIFT | Без Blur,SIFT,14,6,6,5,0.8333,2.057,232.639
+SIFT | Без CLAHE,SIFT,29,19,15,13,0.8667,0.875,2.135
+SIFT | Без White Balance,SIFT,22,17,11,11,1.0,1.079,2.23
+SIFT | Без фільтрів,SIFT,14,10,7,7,1.0,0.772,3.942
+SIFT | ratio=0.70,SIFT,7,6,6,6,1.0,0.341,57.618
+SIFT | ratio=0.75,SIFT,13,10,7,7,1.0,1.32,2.083
+"SIFT | ratio=0.80, mutual=False",SIFT,39,18,14,11,0.7857,1.401,2.369
+SIFT | thr=5.0 px,SIFT,22,11,11,9,0.8182,0.963,1.974
+ORB  | Повний (WB+CLAHE+Blur),ORB,32,16,11,9,0.8182,1.651,3.449
