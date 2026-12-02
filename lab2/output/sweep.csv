@@ -1,0 +1,17 @@
+color_mode,method,value_min,exg_max,count,time_s
+none,contour,92,45,68,1.13
+none,canny,92,45,36,1.0
+none,gabor,92,45,68,1.51
+gray,contour,92,45,69,1.89
+gray,canny,92,45,40,1.77
+gray,gabor,92,45,69,1.94
+sepia,contour,92,45,0,0.09
+sepia,canny,92,45,0,0.09
+sepia,gabor,92,45,0,0.13
+negative,contour,92,45,14,0.61
+negative,canny,92,45,42,2.82
+negative,gabor,92,45,14,0.62
+none,contour,80,45,57,1.85
+none,contour,88,55,59,1.92
+none,contour,96,45,68,1.95
+none,contour,96,65,57,1.97
