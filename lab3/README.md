@@ -18,7 +18,3 @@ python main.py --image data/kpi_bing.png --output output
 python main.py --image data/kpi_bing.png --output output --ablation --sweep
 ```
 
-## Тестування
-```bash
-python -m unittest discover tests
-```
