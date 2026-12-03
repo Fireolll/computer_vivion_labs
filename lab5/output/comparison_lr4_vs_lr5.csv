@@ -1,0 +1,4 @@
+mode,n_input_matches,n_after_mask,n_after_dbscan,n_inliers,n_good_roi,n_inliers_roi,p_id,mean_reproj_px,control_reproj_px
+ЛР № 4 (ручний ROI),22,,,12,11,9,0.8182,1.271,2.05
+ЛР № 5 (K-Means маска),13,13,,10,10,8,0.8,1.144,2.98
+ЛР № 5 (DBSCAN + K-Means),12,12,20,10,10,8,0.8,1.144,2.98

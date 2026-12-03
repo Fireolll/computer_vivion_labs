@@ -1,0 +1,181 @@
+{
+  "config": {
+    "landsat_path": "data/landsat.png",
+    "bing_path": "data/bing.png",
+    "roi_path": "data/roi.json",
+    "control_points_path": "data/control_points.json",
+    "output_dir": "output",
+    "max_width": 1600,
+    "detector": "SIFT",
+    "nfeatures": 6000,
+    "ratio": 0.8,
+    "ransac_thr": 10.0,
+    "mutual_check": true,
+    "min_match_dist_px": 3.0,
+    "use_white_balance": true,
+    "use_clahe": true,
+    "clahe_clip_limit": 2.0,
+    "clahe_tile_grid": [
+      8,
+      8
+    ],
+    "use_bing_blur": true,
+    "bing_blur_kernel": [
+      5,
+      5
+    ],
+    "bing_blur_sigma": 1.5,
+    "use_median": false,
+    "kmeans_k": 4,
+    "kmeans_attempts": 5,
+    "kmeans_k_sweep": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "kmeans_morph_size": 5,
+    "kmeans_max_pixels_per_cluster": 300,
+    "dbscan_eps_factor": 0.1,
+    "dbscan_min_samples": 2,
+    "kmeans_mask_dilate_px": 15
+  },
+  "n_kp_landsat": 2663,
+  "n_kp_bing": 6000,
+  "kmeans": {
+    "k": 4,
+    "building_idx": 2,
+    "silhouette": 0.28493404388427734,
+    "davies_bouldin": 1.1773852757731074,
+    "building_mask_ratio": 0.1272778576759935,
+    "iou_with_manual_roi": 0.25587874450465187,
+    "k_sweep": [
+      {
+        "k": 2,
+        "silhouette": 0.4137139618396759,
+        "davies_bouldin": 0.9166590398726399,
+        "building_idx": 0,
+        "building_mask_ratio": 0.5257595893029436
+      },
+      {
+        "k": 3,
+        "silhouette": 0.3013320565223694,
+        "davies_bouldin": 1.2625973239046517,
+        "building_idx": 1,
+        "building_mask_ratio": 0.24662758733684076
+      },
+      {
+        "k": 4,
+        "silhouette": 0.28493404388427734,
+        "davies_bouldin": 1.1773852757731074,
+        "building_idx": 2,
+        "building_mask_ratio": 0.1272778576759935
+      },
+      {
+        "k": 5,
+        "silhouette": 0.2753486633300781,
+        "davies_bouldin": 1.1695040805450752,
+        "building_idx": 3,
+        "building_mask_ratio": 0.09515574083850649
+      },
+      {
+        "k": 6,
+        "silhouette": 0.2631162703037262,
+        "davies_bouldin": 1.1258080380315427,
+        "building_idx": 5,
+        "building_mask_ratio": 0.07374706449909887
+      }
+    ],
+    "profiles": [
+      {
+        "cluster": 0.0,
+        "pixels": 37692.0,
+        "share": 0.3430849611330578,
+        "mean_L": 110.65425109863281,
+        "mean_a": 113.99434661865234,
+        "mean_b": 136.15206909179688,
+        "mean_ExG": 46.358829498291016,
+        "mean_texture": 43.7238883972168,
+        "building_score": -3.375689929753931
+      },
+      {
+        "cluster": 1.0,
+        "pixels": 22380.0,
+        "share": 0.20371010904589393,
+        "mean_L": 184.25540161132812,
+        "mean_a": 139.2555389404297,
+        "mean_b": 124.13065338134766,
+        "mean_ExG": -38.15107345581055,
+        "mean_texture": 60.35379409790039,
+        "building_score": 1.8891166040578504
+      },
+      {
+        "cluster": 2.0,
+        "pixels": 18885.0,
+        "share": 0.17189747137317726,
+        "mean_L": 154.72178649902344,
+        "mean_a": 136.5648956298828,
+        "mean_b": 120.15816497802734,
+        "mean_ExG": -31.828594207763672,
+        "mean_texture": 129.04039001464844,
+        "building_score": 2.923078670263693
+      },
+      {
+        "cluster": 3.0,
+        "pixels": 30905.0,
+        "share": 0.281307458447871,
+        "mean_L": 102.69911193847656,
+        "mean_a": 129.95660400390625,
+        "mean_b": 127.85313415527344,
+        "mean_ExG": -5.177705764770508,
+        "mean_texture": 64.24665832519531,
+        "building_score": -1.4365053445676126
+      }
+    ]
+  },
+  "dbscan": {
+    "eps_px": 149.2,
+    "eps_basis": "dbscan_eps_factor * max(висота, ширина) знімка Bing",
+    "min_samples": 2,
+    "n_removed": 2
+  },
+  "comparison": [
+    {
+      "mode": "ЛР № 4 (ручний ROI)",
+      "n_input_matches": 22,
+      "n_after_mask": null,
+      "n_after_dbscan": null,
+      "n_inliers": 12,
+      "n_good_roi": 11,
+      "n_inliers_roi": 9,
+      "p_id": 0.8182,
+      "mean_reproj_px": 1.271,
+      "control_reproj_px": 2.05
+    },
+    {
+      "mode": "ЛР № 5 (K-Means маска)",
+      "n_input_matches": 13,
+      "n_after_mask": 13,
+      "n_after_dbscan": null,
+      "n_inliers": 10,
+      "n_good_roi": 10,
+      "n_inliers_roi": 8,
+      "p_id": 0.8,
+      "mean_reproj_px": 1.144,
+      "control_reproj_px": 2.98
+    },
+    {
+      "mode": "ЛР № 5 (DBSCAN + K-Means)",
+      "n_input_matches": 12,
+      "n_after_mask": 12,
+      "n_after_dbscan": 20,
+      "n_inliers": 10,
+      "n_good_roi": 10,
+      "n_inliers_roi": 8,
+      "p_id": 0.8,
+      "mean_reproj_px": 1.144,
+      "control_reproj_px": 2.98
+    }
+  ]
+}
