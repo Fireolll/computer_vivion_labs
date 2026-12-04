@@ -1,0 +1,226 @@
+{
+  "variant": "9 (6 спеціальних знаків, табл. 1 методички)",
+  "raster": [
+    9,
+    7
+  ],
+  "n_inputs": 63,
+  "class_names": [
+    "+",
+    "=",
+    "?",
+    "!",
+    "*",
+    "#"
+  ],
+  "n_train": 378,
+  "n_test": 162,
+  "variants_per_class": 90,
+  "train_ratio": 0.7,
+  "max_shift": 1,
+  "max_noise_pixels": 3,
+  "hidden": 16,
+  "epochs": 3000,
+  "learning_rate": 0.1,
+  "momentum": 0.9,
+  "l2": 0.0001,
+  "initial_loss": 1.8920524524107818,
+  "final_loss": 0.009700674587099884,
+  "train_acc": 1.0,
+  "test_acc": 1.0,
+  "baseline_acc": 0.36419753086419754,
+  "epochs_to_95": 42,
+  "train_seconds": 1.3932613000069978,
+  "infer_ms": 0.00037401234608913924,
+  "confusion_matrix": [
+    [
+      27,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      27,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      27,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      27,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      27,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      27
+    ]
+  ],
+  "per_class": [
+    {
+      "class": 0,
+      "support": 27,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "class": 1,
+      "support": 27,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "class": 2,
+      "support": 27,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "class": 3,
+      "support": 27,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "class": 4,
+      "support": 27,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "class": 5,
+      "support": 27,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  ],
+  "robustness": [
+    {
+      "level": 0,
+      "accuracy": 1.0,
+      "samples": 54
+    },
+    {
+      "level": 1,
+      "accuracy": 1.0,
+      "samples": 240
+    },
+    {
+      "level": 2,
+      "accuracy": 1.0,
+      "samples": 240
+    },
+    {
+      "level": 3,
+      "accuracy": 0.9791666666666666,
+      "samples": 240
+    },
+    {
+      "level": 4,
+      "accuracy": 0.9583333333333334,
+      "samples": 240
+    }
+  ],
+  "hidden_experiment": [
+    {
+      "hidden": 4,
+      "train_acc": 0.9894179894179894,
+      "test_acc": 0.8209876543209876,
+      "seconds": 0.9227360000077169
+    },
+    {
+      "hidden": 8,
+      "train_acc": 1.0,
+      "test_acc": 0.9814814814814815,
+      "seconds": 0.9518397999927402
+    },
+    {
+      "hidden": 16,
+      "train_acc": 1.0,
+      "test_acc": 1.0,
+      "seconds": 1.3416872000088915
+    },
+    {
+      "hidden": 32,
+      "train_acc": 1.0,
+      "test_acc": 0.9876543209876543,
+      "seconds": 1.5040177999908337
+    }
+  ],
+  "demo": [
+    {
+      "name": "зразок 1 (потовщений «+»)",
+      "expected": "+",
+      "predicted": "+",
+      "confidence": 0.999991849131337,
+      "correct": true
+    },
+    {
+      "name": "зразок 2 (зсунутий «=»)",
+      "expected": "=",
+      "predicted": "=",
+      "confidence": 0.9999176184676148,
+      "correct": true
+    },
+    {
+      "name": "зразок 3 (зашумлений «?»)",
+      "expected": "?",
+      "predicted": "?",
+      "confidence": 0.9996928138884706,
+      "correct": true
+    },
+    {
+      "name": "зразок 4 (зсунутий «!»)",
+      "expected": "!",
+      "predicted": "!",
+      "confidence": 0.9998922879945459,
+      "correct": true
+    },
+    {
+      "name": "зразок 5 (збільшена «*»)",
+      "expected": "*",
+      "predicted": "*",
+      "confidence": 0.9943274057489427,
+      "correct": true
+    },
+    {
+      "name": "зразок 6 (зашумлений «#»)",
+      "expected": "#",
+      "predicted": "#",
+      "confidence": 0.999891494444917,
+      "correct": true
+    }
+  ]
+}
