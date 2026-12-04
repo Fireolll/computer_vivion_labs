@@ -1,0 +1,138 @@
+{
+  "video": {
+    "path": "378100.mp4",
+    "original_resolution": [
+      2160,
+      3840
+    ],
+    "processing_resolution": [
+      720,
+      1280
+    ],
+    "fps": 59.94,
+    "total_frames": 800,
+    "processed_frames": 800
+  },
+  "parameters": {
+    "count_line_y": 793,
+    "count_line_y_ratio": 0.62,
+    "warmup_frames": 20,
+    "max_age": 8,
+    "min_track_hits": 5
+  },
+  "total_unique_tracks_created": 229,
+  "suppressed_duplicate_crossings": 8,
+  "total_vehicles": 17,
+  "count_events": [
+    {
+      "frame": 28,
+      "track_id": 1,
+      "direction": "down"
+    },
+    {
+      "frame": 32,
+      "track_id": 6,
+      "direction": "down"
+    },
+    {
+      "frame": 114,
+      "track_id": 30,
+      "direction": "down"
+    },
+    {
+      "frame": 163,
+      "track_id": 54,
+      "direction": "down"
+    },
+    {
+      "frame": 213,
+      "track_id": 51,
+      "direction": "down"
+    },
+    {
+      "frame": 255,
+      "track_id": 67,
+      "direction": "down"
+    },
+    {
+      "frame": 310,
+      "track_id": 98,
+      "direction": "down"
+    },
+    {
+      "frame": 372,
+      "track_id": 84,
+      "direction": "down"
+    },
+    {
+      "frame": 434,
+      "track_id": 122,
+      "direction": "down"
+    },
+    {
+      "frame": 469,
+      "track_id": 113,
+      "direction": "down"
+    },
+    {
+      "frame": 530,
+      "track_id": 162,
+      "direction": "up"
+    },
+    {
+      "frame": 603,
+      "track_id": 144,
+      "direction": "down"
+    },
+    {
+      "frame": 640,
+      "track_id": 160,
+      "direction": "down"
+    },
+    {
+      "frame": 699,
+      "track_id": 173,
+      "direction": "down"
+    },
+    {
+      "frame": 753,
+      "track_id": 184,
+      "direction": "down"
+    },
+    {
+      "frame": 761,
+      "track_id": 211,
+      "direction": "down"
+    },
+    {
+      "frame": 799,
+      "track_id": 226,
+      "direction": "down"
+    }
+  ],
+  "direction_summary": {
+    "down": 16,
+    "up": 1
+  },
+  "max_active_tracks": 7,
+  "average_processing_fps": 19.8,
+  "processing_time_sec": 40.4,
+  "screenshots": [
+    {
+      "file": "counted_frame_01.jpg",
+      "frame": 28
+    },
+    {
+      "file": "counted_frame_02.jpg",
+      "frame": 255
+    },
+    {
+      "file": "counted_frame_03.jpg",
+      "frame": 603
+    },
+    {
+      "file": "counted_frame_04.jpg",
+      "frame": 799
+    }
+  ]
+}
